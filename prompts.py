@@ -9,6 +9,8 @@
 # without touching retrieval or generation logic.
 # =============================================================================
 
+from __future__ import annotations  # Enables PEP 563 deferred annotations (Python 3.8 compatible)
+
 
 # ── System Prompt ──────────────────────────────────────────────────────────────
 # This prompt is sent as the "system" role in every chat request.

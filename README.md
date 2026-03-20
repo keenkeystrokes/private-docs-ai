@@ -137,7 +137,7 @@ Open it in your browser — the app loads instantly.
 
 ## How to Use
 
-1. **Upload PDFs** — Click "Browse files" in the sidebar and select one or more PDFs.
+1. **Upload PDFs** — Click "Browse files" in the sidebar and select one or more PDFs.req
    Each file is automatically extracted, chunked, embedded, and stored locally.
 
 2. **Wait for indexing** — A spinner shows progress. Larger PDFs take longer because each chunk must be embedded by the local model.
