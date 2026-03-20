@@ -1,0 +1,49 @@
+# =============================================================================
+# .gitignore — PrivateDocs AI
+# =============================================================================
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environments ───────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+privatedocenv/
+
+# ── ChromaDB persisted data ───────────────────────────────────────────────────
+# The ./data directory can grow large (embeddings for many documents).
+# Each user should build their own local index from their own PDFs.
+data/
+
+# ── Uploaded PDFs (if you ever cache them locally) ────────────────────────────
+*.pdf
+
+# ── macOS system files ────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ── IDE / editor ──────────────────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# ── Environment variables / secrets ───────────────────────────────────────────
+.env
+.env.*
+
+
+# ── Streamlit cache ───────────────────────────────────────────────────────────
+.streamlit/

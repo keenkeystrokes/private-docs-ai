@@ -1,0 +1,32 @@
+# =============================================================================
+# requirements.txt — PrivateDocs AI
+#
+# Install all dependencies with:
+#   pip install -r requirements.txt
+#
+# Notes:
+#   - Ollama itself is a separate binary, NOT a Python package.
+#     Install it from https://ollama.com and run: ollama serve
+#   - chromadb bundles its own HNSW index (hnswlib) and SQLite backend —
+#     no separate vector DB server is needed.
+#   - streamlit >= 1.32 is required for st.write_stream() (streaming tokens).
+# =============================================================================
+
+# ── Web UI ────────────────────────────────────────────────────────────────────
+# st.write_stream() was introduced in Streamlit 1.31; 1.32+ is recommended.
+streamlit>=1.32.0
+
+# ── PDF Parsing ───────────────────────────────────────────────────────────────
+# pypdf is the actively maintained successor to PyPDF2.
+pypdf>=4.0.0
+
+# ── Local LLM + Embeddings (Ollama Python client) ─────────────────────────────
+# Thin wrapper around the Ollama REST API.
+# Supports both streaming chat and embedding generation.
+# Works with ollama binary >= 0.1.x running locally.
+ollama>=0.1.8
+
+# ── Vector Database ───────────────────────────────────────────────────────────
+# ChromaDB with PersistentClient (on-disk storage via SQLite + HNSW).
+# chromadb >= 0.4.24 introduced the PersistentClient API used in db.py.
+chromadb>=0.4.24
